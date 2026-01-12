@@ -6,4 +6,4 @@ All user data, including habit lists, completion status, selected mode, and lock
 
 This extension does not use analytics, tracking, advertisements, or third-party services.
 
-If you have questions, contact: support@myhabits-extension.com
+If you have questions, contact: parmjitkaur0069[ at ]gmail.com
